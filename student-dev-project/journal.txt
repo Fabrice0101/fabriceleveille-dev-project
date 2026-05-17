@@ -8,5 +8,6 @@ Partie 1
 	- Rempli le fichier HTML d'informations
 
 Partie 2
-	-J'ai realisé le premier commit "Test du premier commit"
-	
+	-J'ai realisé le premier commit "Commit initial du student-dev-project"
+	je realise maintenant la modification au sein du fichie html en ajoutant une nouvelle balise <p>
+
