@@ -1,0 +1,12 @@
+Partie 1
+-Pour realiser ce projet j'ai du suivre les différents étapes  
+	- Lancer le git bash
+	- La creation du dossier student-dev-project avec la commande mkdir
+		'mkdir student-dev-project' puis j'ai fait 'cd student-dev-project'
+	- La creation du fichier html avec la commande 'touch index.html'
+	- Ouvert VScode depuis git bash avec la commande 'code .'
+	- Rempli le fichier HTML d'informations
+
+Partie 2
+	-J'ai realisé le premier commit "Test du premier commit"
+	
