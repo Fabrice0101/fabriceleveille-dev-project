@@ -9,5 +9,10 @@ Partie 1
 
 Partie 2
 	-J'ai realisé le premier commit "Commit initial du student-dev-project"
-	je realise maintenant la modification au sein du fichie html en ajoutant une nouvelle balise <p>
+	je realise maintenant la modification au sein du fichier html en ajoutant une nouvelle balise <p>
 
+
+Partie 3
+	-Je viens de faire le deuxième commit maintenant suite a cette modification je vais realiser le dernier commit avant de push.
+
+Le probleme que j'ai rencontre c'est que j'avais déjà des fichiers dans le repository en faisant git push -u origin master --force , la commande a écrasé les fichiers existants et efface les commits precedents
